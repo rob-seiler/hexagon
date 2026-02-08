@@ -1,0 +1,158 @@
+export type Locale = 'de' | 'en';
+
+export const translations = {
+  de: {
+    // Toolbar
+    appTitle: 'Hexagon Regal Planer',
+    save: 'Speichern',
+    load: 'Laden',
+    svgExport: 'SVG Export',
+    saveProject: 'Projekt speichern',
+    loadProject: 'Projekt laden',
+    exportAsSvg: 'Als SVG exportieren',
+    hexagon: 'Hexagon',
+    hexagons: 'Hexagone',
+    wallMounts: 'Wandhalterungen',
+    doneOf: 'von',
+    done: 'erledigt',
+    weightPerHex: 'Gewicht pro Hexagon in Gramm',
+    totalWeight: 'Gesamtgewicht',
+    loadError: 'Fehler beim Laden der Datei',
+
+    // Tools
+    tools: 'Werkzeuge',
+    toolAdd: 'Hinzufügen',
+    toolPaint: 'Färben',
+    toolDelete: 'Löschen',
+    toolWallmount: 'Wandhalterung',
+    toolDone: 'Erledigt',
+
+    // Shapes
+    shapes: 'Formen',
+    shapeRectangle: 'Rechteck',
+    shapeCircle: 'Kreis',
+    shapeRing: 'Ring',
+    shapeHexagon: 'Hexagon',
+    shapeTriangle: 'Dreieck',
+    shapeDiamond: 'Raute',
+    shapeHeart: 'Herz',
+    shapeStar: 'Stern',
+    shapeArc: 'Bogen',
+    shapeRocket: 'Rakete',
+    shapeCloud: 'Wolke',
+    shapeLShape: 'L-Form',
+    shapeTShape: 'T-Form',
+    shapeStairs: 'Treppe',
+    width: 'Breite:',
+    height: 'Höhe:',
+    size: 'Größe:',
+    degrees: 'Gradzahl:',
+    withFire: 'Mit Feuer',
+    bumps: 'Beulen:',
+    generate: 'Generieren',
+    reset: 'Zurücksetzen',
+    rotate: 'Rotieren:',
+    rotateCCW: '60° gegen Uhrzeigersinn',
+    rotateCW: '60° im Uhrzeigersinn',
+
+    // Colors
+    colors: 'Farben',
+    customColor: 'Eigene Farbe:',
+
+    // Background
+    background: 'Hintergrund',
+    bgDarkBlue: 'Dunkelblau',
+    bgBlack: 'Schwarz',
+    bgWhite: 'Weiß',
+    bgLightGray: 'Hellgrau',
+    bgDarkGray: 'Dunkelgrau',
+    bgDarkGreen: 'Dunkelgrün',
+
+    // Image Import
+    importImage: 'Bild importieren',
+    chooseImage: 'Bild wählen',
+    resolution: 'Auflösung:',
+    numColors: 'Farben:',
+    import: 'Importieren',
+    cancel: 'Abbrechen',
+    preview: 'Vorschau',
+  },
+  en: {
+    // Toolbar
+    appTitle: 'Hexagon Shelf Planner',
+    save: 'Save',
+    load: 'Load',
+    svgExport: 'SVG Export',
+    saveProject: 'Save project',
+    loadProject: 'Load project',
+    exportAsSvg: 'Export as SVG',
+    hexagon: 'Hexagon',
+    hexagons: 'Hexagons',
+    wallMounts: 'Wall mounts',
+    doneOf: 'of',
+    done: 'done',
+    weightPerHex: 'Weight per hexagon in grams',
+    totalWeight: 'Total weight',
+    loadError: 'Error loading file',
+
+    // Tools
+    tools: 'Tools',
+    toolAdd: 'Add',
+    toolPaint: 'Paint',
+    toolDelete: 'Delete',
+    toolWallmount: 'Wall Mount',
+    toolDone: 'Done',
+
+    // Shapes
+    shapes: 'Shapes',
+    shapeRectangle: 'Rectangle',
+    shapeCircle: 'Circle',
+    shapeRing: 'Ring',
+    shapeHexagon: 'Hexagon',
+    shapeTriangle: 'Triangle',
+    shapeDiamond: 'Diamond',
+    shapeHeart: 'Heart',
+    shapeStar: 'Star',
+    shapeArc: 'Arc',
+    shapeRocket: 'Rocket',
+    shapeCloud: 'Cloud',
+    shapeLShape: 'L-Shape',
+    shapeTShape: 'T-Shape',
+    shapeStairs: 'Stairs',
+    width: 'Width:',
+    height: 'Height:',
+    size: 'Size:',
+    degrees: 'Degrees:',
+    withFire: 'With fire',
+    bumps: 'Bumps:',
+    generate: 'Generate',
+    reset: 'Reset',
+    rotate: 'Rotate:',
+    rotateCCW: '60° counter-clockwise',
+    rotateCW: '60° clockwise',
+
+    // Colors
+    colors: 'Colors',
+    customColor: 'Custom color:',
+
+    // Background
+    background: 'Background',
+    bgDarkBlue: 'Dark blue',
+    bgBlack: 'Black',
+    bgWhite: 'White',
+    bgLightGray: 'Light gray',
+    bgDarkGray: 'Dark gray',
+    bgDarkGreen: 'Dark green',
+
+    // Image Import
+    importImage: 'Import Image',
+    chooseImage: 'Choose Image',
+    resolution: 'Resolution:',
+    numColors: 'Colors:',
+    import: 'Import',
+    cancel: 'Cancel',
+    preview: 'Preview',
+  },
+} as const;
+
+export type TranslationKey = keyof typeof translations.de;
